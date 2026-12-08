@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "KetchupCoin: nothing comes out for a year, then all of it comes out at once — that's the vesting schedule."
+LINE = "KetchupCoin: nothing for a year, then all of it at once — that's the vesting schedule."
 
 
 def main() -> None:
